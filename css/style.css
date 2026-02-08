@@ -1,0 +1,418 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.top-menu__logo {
+    cursor: pointer;
+}
+
+.top-menu {
+    height: 176px;
+    margin-top: 57px;
+    display: flex;
+    justify-content: space-around;
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 48px;
+    color: #263238;
+}
+
+.top-menu__menu--link {
+    display: inline-block;
+    margin-left: 33px;
+    cursor: pointer;
+}
+
+.top-menu__button {
+    box-sizing: border-box;
+    width: 220px;
+    height: 70px;
+    border: 2px solid #263238;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+    cursor: pointer;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+}
+
+.content__info {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+
+
+}
+
+.content__info--title {
+    width: 386px;
+    height: 240px;
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.content__info--text {
+    width: 632px;
+    height: 108px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+}
+
+.content__button--get {
+    width: 438px;
+    height: 118px;
+    background: #263238;
+    border-radius: 15px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 54px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.content__button--get:hover {
+    background: #FFFFFF;
+    color: #263238;
+    border: 1px #263238 solid;
+    box-shadow: #000000 20px 20px 20px;
+}
+
+.content__button--get:active {
+    background: #FFFFFF;
+    color: #12a8f3;
+    border: 1px #1699da solid;
+    box-shadow: #000000 10px 10px 10px;
+}
+
+.skills {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 103px;
+}
+
+.skills__title {
+    /* Skills */
+
+
+    width: 124px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    /* identical to box height, or 167% */
+
+    color: #000000;
+
+}
+
+.skills__content {
+    display: grid;
+    grid-template-columns: 484px 484px 484px;
+    grid-template-rows: 600px;
+    gap: 35px;
+    margin-top: 92px;
+}
+
+
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    background: #F5F5F5;
+    padding: 51px;
+    align-items: stretch;
+}
+
+.skill___title {
+    width: 137px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 80px;
+    color: #263238;
+}
+
+.skill__text {
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #8F95A5;
+}
+
+.skill__button {
+    width: 218px;
+    height: 60px;
+    background: #263238;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #FFFFFF;
+    border-radius: 5px;
+    margin-top: 33px;
+    cursor: pointer;
+}
+
+.skill__image {
+    width: 256px;
+    height: 256px;
+    display: flex;
+    align-items: center;
+}
+
+.about {
+    max-width: 1600px;
+    display: flex;
+    margin-top: 122px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.about__title {
+
+    width: 219px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.about__text {
+
+    width: 635px;
+    height: 240px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+}
+
+.about__images {
+    margin-left: 150px;
+}
+
+.skill__price {
+    display: flex;
+    flex-direction: column;
+
+    padding: 51px;
+    align-items: stretch;
+}
+
+
+.contact {
+    display: flex;
+    justify-content: center;
+    margin-top: 119px;
+}
+
+.contact__form--title {
+    width: 269px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.contact__form--text {
+
+    width: 776px;
+    height: 60px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+}
+
+.form__email {
+
+    box-sizing: border-box;
+    width: 450px;
+    height: 80px;
+    border: 1px solid #8F95A5;
+    border-radius: 10px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #8F95A5;
+    padding-left: 33px;
+}
+
+.form__button {
+    width: 264px;
+    height: 80px;
+    background: #263238;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #FFFFFF;
+    border-radius: 5px;
+    margin-top: 33px;
+    cursor: pointer;
+    margin-left: 12px;
+}
+
+.footer {
+    padding: 31px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #C4C4C4;
+
+}
+
+.footer__menu--link {
+    display: inline;
+    width: 776px;
+    height: 36px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+}
+
+.burger{
+    display: none;
+}
+
+@media screen and (max-width: 1366px) {
+    .top-menu {
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .top-menu__menu--link {
+
+        margin-left: 20px;
+
+    }
+
+    .top-menu__conteiner {
+        margin-left: 30px;
+    }
+
+    .learn_img {
+        width: 80%;
+    }
+
+    .skills__content {
+        display: grid;
+        grid-template-columns: 484px 484px;
+        grid-template-rows: 600px 600px;
+
+    }
+
+    .business__img {
+        width: 80%;
+    }
+
+    .about__text {
+        width: 500px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    
+   
+    
+    .top-menu {
+        display: flex;
+        justify-content: space-around;
+        margin-left: 300px;
+      
+    }
+
+    .top-menu__menu--link {
+
+        margin-left: 20px;
+
+    }
+
+    .top-menu__conteiner {
+        margin-left: 30px;
+    }
+
+    .learn_img {
+        width: 80%;
+    }
+
+    .skills__content {
+        display: grid;
+        grid-template-columns: 484px 484px;
+        grid-template-rows: 600px 600px;
+
+    }
+
+    .business__img {
+        width: 80%;
+    }
+
+    .about__text {
+        width: 500px;
+    }
+ 
+    .top-menu__menu{
+        display: none;
+    }
+    
+    .burger{
+        display: block;
+        cursor: pointer;
+    }
+
+
+}
